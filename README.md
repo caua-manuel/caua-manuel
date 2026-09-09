@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cauã Manuel
+# Caua Manuel
 
 **Desenvolvedor Back-End em formação · Estudante de Ciências da Computação**
 
